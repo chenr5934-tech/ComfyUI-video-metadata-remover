@@ -1,0 +1,14 @@
+[project]
+name = "ComfyUI-video-metadata-remover"
+version = "1.0.0"
+description = "ComfyUI video save node based on the official SaveVideo, with a save_metadata toggle to strip workflow metadata from saved videos."
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.comfy]
+PublisherId = "chenr5934-tech"
+DisplayName = "ComfyUI Video Metadata Remover"
+Icon = ""
+InstallType = "git-clone"
